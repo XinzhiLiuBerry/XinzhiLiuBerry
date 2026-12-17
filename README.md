@@ -1,5 +1,13 @@
 # Xinzhi (Berry) Liu
 
+[![Website](https://img.shields.io/badge/Website-xinzhiliuberry.github.io-1f5a8c?style=flat-square&logo=githubpages&logoColor=white)](https://xinzhiliuberry.github.io/)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=cK_XQhAAAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--8032--0965-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-8032-0965)
+[![Web of Science](https://img.shields.io/badge/Web%20of%20Science-JXM--0722--2024-5E33BF?style=flat-square&logo=clarivate&logoColor=white)](https://www.webofscience.com/wos/author/record/JXM-0722-2024)
+[![Scopus](https://img.shields.io/badge/Scopus-58737537000-E9711C?style=flat-square&logo=elsevier&logoColor=white)](https://www.scopus.com/authid/detail.uri?authorId=58737537000)
+[![Warwick](https://img.shields.io/badge/Warwick-profile-5B3069?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nd2hpdGUnPjxwYXRoIGQ9J00xMiAyIDIgN3YyaDIwVjd6Jy8%2BPHBhdGggZD0nTTQgMTBoMi41djhINHpNOC41IDEwSDExdjhIOC41ek0xMyAxMGgyLjV2OEgxM3pNMTcuNSAxMEgyMHY4aC0yLjV6TTIgMTloMjB2M0gyeicvPjwvc3ZnPg%3D%3D)](https://profiles.warwick.ac.uk/u2471719-xinzhi-liu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-xinzhi--liu-0A66C2?style=flat-square)](https://www.linkedin.com/in/xinzhi-liu-585a4b17b/)
+
 Power electronics engineer working on GaN and SiC device reliability at circuit level. I build the test hardware, gate drivers and measurement workflows that show how wide bandgap devices behave, degrade and fail under real converter conditions, and use SPICE and TCAD to explain what the measurements show.
 
 Postdoctoral Research Fellow, [PERC Lab](https://warwick.ac.uk/fac/sci/eng/engresearch/electricalpowerandcontrol/electrothermalcharacterisationandreliabilitylab/), School of Engineering, University of Warwick, UK.
@@ -32,7 +40,3 @@ Full profile, CV and publication list: **[xinzhiliuberry.github.io](https://xinz
 ### Code
 
 - [ltspice-data-reducer](https://github.com/XinzhiLiuBerry/ltspice-data-reducer): shrink large LTspice transient exports while keeping signal peaks
-
-### Links
-
-[Website](https://xinzhiliuberry.github.io/) · [LinkedIn](https://www.linkedin.com/in/xinzhi-liu-585a4b17b/) · [Google Scholar](https://scholar.google.com/citations?user=cK_XQhAAAAAJ) · [ORCID](https://orcid.org/0000-0002-8032-0965) · [Warwick profile](https://profiles.warwick.ac.uk/u2471719-xinzhi-liu)
