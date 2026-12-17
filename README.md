@@ -4,7 +4,7 @@ Power electronics engineer working on GaN and SiC device reliability at circuit 
 
 Postdoctoral Research Fellow, [PERC Lab](https://warwick.ac.uk/fac/sci/eng/engresearch/electricalpowerandcontrol/electrothermalcharacterisationandreliabilitylab/), School of Engineering, University of Warwick, UK.
 
-Full profile, CV and publication list: **[berryliu202.github.io](https://berryliu202.github.io/)**
+Full profile, CV and publication list: **[xinzhiliuberry.github.io](https://xinzhiliuberry.github.io/)**
 
 ### Current work
 
@@ -27,12 +27,12 @@ Full profile, CV and publication list: **[berryliu202.github.io](https://berryli
 - **X. Liu** et al., "Evaluation of Third Quadrant Dynamic On-resistance and Thermal Impedance of GaN e-HEMTs using Converter Level Switching Tests," *ECCE Europe*, 2026. [doi:10.1109/ECCEEUROPE67962.2026.11737951](https://doi.org/10.1109/ECCEEUROPE67962.2026.11737951)
 - O. Alatise, H. Ayala, **X. Liu** et al., "Integrated Robustness Test Systems of Wide Bandgap Power Devices," *IEEE Journal of Emerging and Selected Topics in Power Electronics*, 2026. [doi:10.1109/JESTPE.2026.3751357](https://doi.org/10.1109/JESTPE.2026.3751357)
 
-27 peer-reviewed papers in total. Full list on [Google Scholar](https://scholar.google.com/citations?user=cK_XQhAAAAAJ) and [ORCID](https://orcid.org/0000-0002-8032-0965).
+28 peer-reviewed papers in total. Full list on [Google Scholar](https://scholar.google.com/citations?user=cK_XQhAAAAAJ) and [ORCID](https://orcid.org/0000-0002-8032-0965).
 
 ### Code
 
-- [ltspice-data-reducer](https://github.com/BerryLiu202/ltspice-data-reducer): shrink large LTspice transient exports while keeping signal peaks
+- [ltspice-data-reducer](https://github.com/XinzhiLiuBerry/ltspice-data-reducer): shrink large LTspice transient exports while keeping signal peaks
 
 ### Links
 
-[Website](https://berryliu202.github.io/) · [LinkedIn](https://www.linkedin.com/in/xinzhi-liu-585a4b17b/) · [Google Scholar](https://scholar.google.com/citations?user=cK_XQhAAAAAJ) · [ORCID](https://orcid.org/0000-0002-8032-0965) · [Warwick profile](https://profiles.warwick.ac.uk/u2471719-xinzhi-liu)
+[Website](https://xinzhiliuberry.github.io/) · [LinkedIn](https://www.linkedin.com/in/xinzhi-liu-585a4b17b/) · [Google Scholar](https://scholar.google.com/citations?user=cK_XQhAAAAAJ) · [ORCID](https://orcid.org/0000-0002-8032-0965) · [Warwick profile](https://profiles.warwick.ac.uk/u2471719-xinzhi-liu)
